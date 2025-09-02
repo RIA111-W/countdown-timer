@@ -1,0 +1,110 @@
+:root{
+  --bg1: #010936;
+  --bg2: #030b1c;
+  --card: rgba(255, 255, 255, 0.792);
+  --accent: #dacbce;
+  --glass: rgba(255, 255, 255, 0.285);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background: linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:#e1e4e7;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.container{
+  width:100%;
+  max-width:860px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:14px;
+  padding:28px;
+  box-shadow:0 10px 30px rgba(213, 11, 11, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.title{
+  margin:0 0 16px 0;
+  font-size:28px;
+  letter-spacing:0.4px;
+  color: #fff;
+  text-align:center;
+}
+
+.controls{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:18px;
+}
+
+.controls label{font-size:13px}
+.controls input[type="datetime-local"]{
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid rgba(229, 18, 18, 0.511);
+  background:var(--glass);
+  color:inherit;
+  font-size:14px;
+}
+
+.buttons{display:flex; gap:8px}
+button{
+  padding:10px 14px;
+  border-radius:8px;
+  border: none;
+  cursor:pointer;
+  font-weight:600;
+  background: linear-gradient(90deg,var(--accent),#5b21b6);
+  color:rgb(220, 203, 203);
+}
+button:disabled{opacity:0.5; cursor:not-allowed}
+
+.option{font-size:13px; display:flex; align-items:center; gap:6px; width:100%; justify-content:center}
+
+.countdown{
+  display:flex;
+  gap:14px;
+  justify-content:center;
+  margin-top:12px;
+  flex-wrap:wrap;
+}
+
+.segment{
+  background: rgba(192, 16, 16, 0.897);
+  padding:16px;
+  border-radius:10px;
+  text-align:center;
+  min-width:96px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45) inset;
+}
+
+.number{
+  display:block;
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:0.8px;
+  color:#e0d3d3;
+}
+.label{display:block; margin-top:6px; font-size:12px; color:rgba(240, 224, 224, 0.8)}
+
+.message{
+  margin-top:14px;
+  text-align:center;
+  font-size:15px;
+  min-height:22px;
+}
+
+/* small screens */
+@media (max-width:520px){
+  .segment{min-width:70px; padding:10px}
+  .number{font-size:22px}
+}

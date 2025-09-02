@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Countdown Timer</h1>
+
+    <!-- Input form (uses datetime-local; fallback handled in JS) -->
+ <form id="timer-form" class="controls" aria-label="Countdown setup">
+  <label for="datetime">Target date & time</label>
+  <input id="datetime" type="datetime-local" required />
+
+  <div class="buttons">
+    <button id="start-btn" type="button">Start</button>
+    <button id="pause-btn" type="button" disabled>Pause</button>
+    <button id="reset-btn" type="button" disabled>Reset</button>
+  </div>
+
+  <label class="option">
+    <input id="sound-checkbox" type="checkbox" /> Play sound at the end
+  </label>
+</form>
+
+</form>
+
+
+    <!-- Display -->
+    <section id="countdown" class="countdown" aria-live="polite" aria-atomic="true">
+      <div class="segment">
+        <span id="days" class="number">00</span>
+        <span class="label">Days</span>
+      </div>
+      <div class="segment">
+        <span id="hours" class="number">00</span>
+        <span class="label">Hours</span>
+      </div>
+      <div class="segment">
+        <span id="minutes" class="number">00</span>
+        <span class="label">Minutes</span>
+      </div>
+      <div class="segment">
+        <span id="seconds" class="number">00</span>
+        <span class="label">Seconds</span>
+      </div>
+    </section>
+
+    <div id="message" role="status" class="message"></div>
+
+    <!-- Optional alarm sound (put alarm.mp3 in same folder) -->
+    <audio id="alarm" src="alarm.mp3" preload="auto"></audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
